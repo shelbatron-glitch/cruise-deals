@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-16T05:04:35.300445+00:00",
- "last_success": "2026-12-16T05:04:35.300445+00:00",
+ "last_checked": "2026-12-16T20:20:10.788884+00:00",
+ "last_success": "2026-12-16T20:20:10.788884+00:00",
  "status": "ok",
  "settings": {
   "deal_discount": 0.4,
@@ -45,8 +45,8 @@
      "vs_typical": 0.771,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322100",
@@ -62,8 +62,8 @@
      "vs_typical": 0.771,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322091",
@@ -79,8 +79,8 @@
      "vs_typical": 0.754,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322094",
@@ -96,8 +96,8 @@
      "vs_typical": 0.754,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322088",
@@ -113,8 +113,8 @@
      "vs_typical": 0.722,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322103",
@@ -130,8 +130,8 @@
      "vs_typical": 0.706,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322090",
@@ -147,8 +147,8 @@
      "vs_typical": 0.69,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322099",
@@ -164,8 +164,8 @@
      "vs_typical": 0.666,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322083",
@@ -198,8 +198,8 @@
      "vs_typical": 0.644,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322096",
@@ -215,8 +215,8 @@
      "vs_typical": 0.644,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322109",
@@ -232,8 +232,8 @@
      "vs_typical": 0.608,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322102",
@@ -249,8 +249,8 @@
      "vs_typical": 0.579,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322106",
@@ -266,8 +266,8 @@
      "vs_typical": 0.575,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322112",
@@ -283,8 +283,8 @@
      "vs_typical": 0.575,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322115",
@@ -300,8 +300,8 @@
      "vs_typical": 0.575,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316343",
@@ -317,8 +317,8 @@
      "vs_typical": 0.572,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/Margaritaville-At-Sea-Beachcomber-723",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322139",
@@ -334,8 +334,8 @@
      "vs_typical": 0.559,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322142",
@@ -351,8 +351,8 @@
      "vs_typical": 0.559,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322145",
@@ -368,8 +368,8 @@
      "vs_typical": 0.559,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322118",
@@ -385,8 +385,8 @@
      "vs_typical": 0.543,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322127",
@@ -402,8 +402,8 @@
      "vs_typical": 0.543,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322130",
@@ -419,8 +419,8 @@
      "vs_typical": 0.543,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322133",
@@ -436,8 +436,8 @@
      "vs_typical": 0.543,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322148",
@@ -453,8 +453,8 @@
      "vs_typical": 0.51,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316339",
@@ -470,8 +470,8 @@
      "vs_typical": 0.497,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/Margaritaville-At-Sea-Beachcomber-723",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316340",
@@ -487,8 +487,8 @@
      "vs_typical": 0.497,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/Margaritaville-At-Sea-Beachcomber-723",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322136",
@@ -504,8 +504,8 @@
      "vs_typical": 0.494,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316344",
@@ -521,8 +521,8 @@
      "vs_typical": 0.465,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/Margaritaville-At-Sea-Beachcomber-723",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322151",
@@ -538,8 +538,8 @@
      "vs_typical": 0.462,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322105",
@@ -555,8 +555,8 @@
      "vs_typical": 0.449,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322108",
@@ -572,8 +572,8 @@
      "vs_typical": 0.449,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322111",
@@ -589,8 +589,8 @@
      "vs_typical": 0.449,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316345",
@@ -606,8 +606,8 @@
      "vs_typical": 0.442,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/Margaritaville-At-Sea-Beachcomber-723",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322154",
@@ -623,8 +623,8 @@
      "vs_typical": 0.413,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322114",
@@ -640,8 +640,8 @@
      "vs_typical": 0.406,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322117",
@@ -657,8 +657,8 @@
      "vs_typical": 0.406,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322138",
@@ -674,8 +674,8 @@
      "vs_typical": 0.406,
      "is_deal": true,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316069",
@@ -708,8 +708,8 @@
      "vs_typical": 0.39,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Independence-Of-The-Seas-531",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5311676",
@@ -725,8 +725,8 @@
      "vs_typical": 0.385,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Rhapsody-Of-The-Seas-661",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322141",
@@ -742,8 +742,8 @@
      "vs_typical": 0.384,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322144",
@@ -759,8 +759,8 @@
      "vs_typical": 0.384,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322121",
@@ -776,8 +776,8 @@
      "vs_typical": 0.38,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322126",
@@ -793,8 +793,8 @@
      "vs_typical": 0.362,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322129",
@@ -810,8 +810,8 @@
      "vs_typical": 0.362,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322132",
@@ -827,8 +827,8 @@
      "vs_typical": 0.362,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322135",
@@ -844,8 +844,8 @@
      "vs_typical": 0.362,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5302596",
@@ -861,8 +861,8 @@
      "vs_typical": 0.356,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Independence-Of-The-Seas-531",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5311263",
@@ -878,8 +878,8 @@
      "vs_typical": 0.353,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Freedom-Of-The-Seas-654",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5309905",
@@ -912,8 +912,8 @@
      "vs_typical": 0.348,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322157",
@@ -929,8 +929,8 @@
      "vs_typical": 0.348,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5311256",
@@ -946,8 +946,8 @@
      "vs_typical": 0.345,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Freedom-Of-The-Seas-654",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5311264",
@@ -963,8 +963,8 @@
      "vs_typical": 0.345,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Freedom-Of-The-Seas-654",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5322147",
@@ -980,8 +980,8 @@
      "vs_typical": 0.341,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/MSC-Seaside-1205",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5302827",
@@ -1014,8 +1014,8 @@
      "vs_typical": 0.33,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Freedom-Of-The-Seas-654",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5313905",
@@ -1048,8 +1048,8 @@
      "vs_typical": 0.302,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Norwegian-Joy-1166",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     }
    ]
   },
@@ -4745,8 +4745,8 @@
      "vs_typical": -0.318,
      "is_deal": false,
      "url": "https://www.cruisemapper.com/ships/Liberty-Of-The-Seas-731",
-     "price_change": null,
-     "new": true
+     "price_change": 0,
+     "new": false
     },
     {
      "id": "5316660",
